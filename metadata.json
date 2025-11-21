@@ -1,0 +1,5 @@
+{
+  "name": "AI Job Prep Copilot",
+  "description": "A general-purpose AI preparation tool for any job role. Analyze JDs, generate study guides, and practice mock interviews.",
+  "requestFramePermissions": []
+}
